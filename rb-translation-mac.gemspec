@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby binding for Apple's Translation framework (LanguageAvailability + TranslationSession via a helper subprocess)"
   spec.description = "rb-translation-mac wraps Apple's Translation framework on macOS / Apple Silicon. LanguageAvailability (status / supported_languages) and TranslationSession (translate / prepare) run inside the TranslationMacHelper subprocess, whose NSApplication run loop services the framework's async work."
-  spec.homepage = "https://github.com/bash0C7/rb-translation-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-translation-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-translation-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-translation-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|

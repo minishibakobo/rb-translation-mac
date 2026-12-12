@@ -13,7 +13,7 @@ Ruby binding for Apple's Translation framework on macOS / Apple Silicon. Calls `
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-translation-mac.git
+git clone https://github.com/minishibakobo/rb-translation-mac.git
 cd rb-translation-mac
 bundle install
 bundle exec rake compile

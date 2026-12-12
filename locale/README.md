@@ -1,6 +1,6 @@
 # translation_mac-locale
 
-Locale-aware easy-to-use layer over [rb-translation-mac](https://github.com/bash0C7/rb-translation-mac).
+Locale-aware easy-to-use layer over [rb-translation-mac](https://github.com/minishibakobo/rb-translation-mac).
 
 Logical sub-gem inside the rb-translation-mac repo (`locale/` directory). Path-loaded into consumer Gemfiles, never published independently to rubygems.org.
 

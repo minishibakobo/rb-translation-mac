@@ -20,12 +20,12 @@ Gem::Specification.new do |spec|
     Bound to the parent rb-translation-mac via path: dependency, not
     published independently to rubygems.org.
   DESC
-  spec.homepage = "https://github.com/bash0C7/rb-translation-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-translation-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-translation-mac/tree/main/locale"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-translation-mac/tree/main/locale"
 
   spec.files = Dir.chdir(__dir__) do
     Dir.glob(["lib/**/*.rb", "sig/**/*.rbs", "README.md"]).reject { |f| File.directory?(f) }
