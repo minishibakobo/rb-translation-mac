@@ -71,9 +71,9 @@ Helper exit codes: `0` success, `2` model not installed, `3` unsupported languag
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold origin
-- `~/dev/src/github.com/bash0C7/rb-natural-language-mac` — its `examples/sentiment_score.rb` uses this gem
-- `~/dev/src/github.com/bash0C7/rb-vision-mac` — sibling on the same scaffold
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold origin
+- `~/dev/src/github.com/minishibakobo/rb-natural-language-mac` — its `examples/sentiment_score.rb` uses this gem
+- `~/dev/src/github.com/minishibakobo/rb-vision-mac` — sibling on the same scaffold
 
 ## Environment requirements
 
